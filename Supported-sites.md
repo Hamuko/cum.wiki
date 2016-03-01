@@ -4,7 +4,7 @@
 | DynastyScans  | No    | Fast (with threads) | Medium            | Pages         |
 | Madokami      | Yes   | Fast                | Bad               | Archives      |
 
-**Login** requires you to have a valid account and enter its details before downloading any files.
+**Login** requires you to have a valid account and enter its details before downloading any files (and possibly before scraping chapter details).
 
 **Download speed** denotes the speed at which chapters are downloaded with. Sites that are counted as being *Fast (with threads)* are considered to download fast with the default configuration thread count.
 
