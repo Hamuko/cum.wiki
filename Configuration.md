@@ -13,6 +13,7 @@ These settings are made to be changed by the user to fit their preferences and l
 | html_parser        | String     | html.parser | HTML parser used by cum and BeautifulSoup.          |
 | madokami.password  | String     | *None*      | Password to use with Madokami.                      |
 | madokami.username  | String     | *None*      | Username to use with Madokami.                      |
+| relative_latest    | Boolean    | False       | Use relative times with `cum latest`.               |
 
 ### Application settings
 
