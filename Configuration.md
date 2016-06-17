@@ -23,8 +23,8 @@ The download directory defaults to `~` on Unix and Linux systems and `%UserProfi
 
 These settings may be edited by the user, but they are mainly to be written by cum itself to store values such as cookies. Therefore they are not recommended to be written into, unless you know what you are doing.
 
-| Setting          | Value type | Default     | Description              |
-| ---------------- | ---------- | -------     |------------------------- |
-| batoto.cookie    | String     | *None*      | Used to login to Batoto. |
-| batoto.member_id | String     | *None*      | Used to login to Batoto. |
-| batoto.pass_hash | String     | *None*      | Used to login to Batoto. |
+| Setting          | Value type | Default | Description              |
+| ---------------- | ---------- | ------- | ------------------------ |
+| batoto.cookie    | String     |         | Used to login to Batoto. |
+| batoto.member_id | String     |         | Used to login to Batoto. |
+| batoto.pass_hash | String     |         | Used to login to Batoto. |
