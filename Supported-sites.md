@@ -3,7 +3,6 @@
 | [Batoto][1]                      | Yes   | Fast (with threads) | Good              | Pages         |
 | [Doki Reader][4]<sup>1</sup>     | No    | Fast (with threads) | Good              | Pages         |
 | [DynastyScans][2]                | No    | Fast (with threads) | Medium            | Pages         |
-| [Fallen Angels][5]<sup>1</sup>   | No    | Fast (with threads) | Good              | Pages         |
 | [Madokami][3]                    | Yes   | Fast                | Bad               | Archives      |
 | [The Yuri Reader][6]<sup>1</sup> | No    | Fast (with threads) | Good              | Pages         |
 
