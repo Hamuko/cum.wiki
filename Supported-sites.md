@@ -1,9 +1,9 @@
 | Site                             | Login | Download Speed      | Scraping accuracy | Download type |
 | -------------------------------- | ----- | ------------------- | ----------------- | ------------- |
-| [Batoto][1]                      | Yes   | Fast (with threads) | Good              | Pages         |
 | [Doki Reader][4]<sup>1</sup>     | No    | Fast (with threads) | Good              | Pages         |
 | [DynastyScans][2]                | No    | Fast (with threads) | Medium            | Pages         |
 | [Madokami][3]                    | Yes   | Fast                | Bad               | Archives      |
+| [MangaDex][1]                    | No    |                     |                   | Pages         |
 | [The Yuri Reader][6]<sup>1</sup> | No    | Fast (with threads) | Good              | Pages         |
 
 **Login** requires you to have a valid account and enter its details before downloading any files (and possibly before scraping chapter details).
@@ -16,7 +16,7 @@
 
 <sup>1) Based on the FoOlSlide API scraper.</sup>
 
-[1]: http://bato.to/
+[1]: https://mangadex.com/
 [2]: http://dynasty-scans.com/
 [3]: https://manga.madokami.al/
 [4]: https://kobato.hologfx.com/reader/
