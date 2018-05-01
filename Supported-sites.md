@@ -3,7 +3,8 @@
 | [Doki Reader][4]<sup>1</sup>     | No    | Fast (with threads) | Good              | Pages         |
 | [DynastyScans][2]                | No    | Fast (with threads) | Medium            | Pages         |
 | [Madokami][3]                    | Yes   | Fast                | Bad               | Archives      |
-| [MangaDex][1]                    | No    |                     |                   | Pages         |
+| [MangaDex][1]                    | No    | Fast (with threads) | ?                 | Pages         |
+| [MangaSupa][7]                   | No    | ?                   | ?                 | Pages         |
 | [The Yuri Reader][6]<sup>1</sup> | No    | Fast (with threads) | Good              | Pages         |
 
 **Login** requires you to have a valid account and enter its details before downloading any files (and possibly before scraping chapter details).
@@ -22,3 +23,4 @@
 [4]: https://kobato.hologfx.com/reader/
 [5]: http://manga.famatg.com/
 [6]: http://www.yuri-ism.net/slide/
+[7]: http://mangasupa.com/
