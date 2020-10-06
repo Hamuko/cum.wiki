@@ -17,7 +17,7 @@
 
 <sup>1) Based on the FoOlSlide API scraper.</sup>
 
-[1]: https://mangadex.com/
+[1]: https://mangadex.org/
 [2]: http://dynasty-scans.com/
 [3]: https://manga.madokami.al/
 [4]: https://kobato.hologfx.com/reader/
